@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://marlon-agents.github.io/skillcraft/sitemap.xml
