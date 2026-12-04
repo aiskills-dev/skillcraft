@@ -1,0 +1,66 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Todo mundo viu o Wrapped do Spotify."
+  },
+  {
+   "scene": 0,
+   "text": "E se existisse um pra quem programa?"
+  },
+  {
+   "scene": 1,
+   "text": "Esse é o rewindcraft."
+  },
+  {
+   "scene": 1,
+   "text": "Ele pega o seu perfil do GitHub e transforma o seu ano de commits num card pronto pra postar."
+  },
+  {
+   "scene": 2,
+   "text": "Passo um."
+  },
+  {
+   "scene": 2,
+   "text": "Digita só o seu usuário do GitHub."
+  },
+  {
+   "scene": 2,
+   "text": "Sem login, sem senha."
+  },
+  {
+   "scene": 3,
+   "text": "Passo dois."
+  },
+  {
+   "scene": 3,
+   "text": "Ele puxa as suas contribuições, a sua sequência de dias seguidos, o seu melhor mês e as linguagens que você mais usa."
+  },
+  {
+   "scene": 4,
+   "text": "Passo três."
+  },
+  {
+   "scene": 4,
+   "text": "Escolhe um dos cinco temas, e o formato: paisagem ou vertical."
+  },
+  {
+   "scene": 5,
+   "text": "Passo quatro."
+  },
+  {
+   "scene": 5,
+   "text": "Baixa o PNG e posta onde você quiser."
+  },
+  {
+   "scene": 6,
+   "text": "É open source, licença MIT."
+  },
+  {
+   "scene": 6,
+   "text": "Procura rewindcraft no GitHub e gera o seu."
+  }
+ ]
+}
