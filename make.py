@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""skillcraft: roteiro + cenas -> MP4 vertical 9:16 com narração PT-BR, legendas palavra a palavra e SFX curtos (sem música).
+"""skillcraft: script + scenes -> vertical 9:16 MP4 with narration, word-by-word captions and short sound effects (no music).
 
-Uso: python3 make.py examples/rewindcraft [--theme lime|neon] [--out out]
+Usage: python3 make.py examples/rewindcraft [--theme lime|neon] [--out out]
 """
 import argparse, json, shutil, subprocess, sys
 from pathlib import Path
@@ -12,7 +12,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project"); ap.add_argument("--theme", default="lime"); ap.add_argument("--out", default="out")
     ap.add_argument("--workers", type=int, default=4); ap.add_argument("--fps", type=int, default=30)
-    ap.add_argument("--audio-dir", default=None, help="pasta com a voz pronta, um arquivo por frase (01, 02, ...)")
+    ap.add_argument("--audio-dir", default=None, help="folder with ready-made voice files, one per sentence (01, 02, ...)")
     ap.add_argument("--chrome", default="-", help="caminho do Chrome/Chromium (opcional)")
     a = ap.parse_args()
     proj = Path(a.project).resolve(); out = (Path(a.out) / proj.name).resolve(); out.mkdir(parents=True, exist_ok=True)
@@ -38,7 +38,7 @@ def main():
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-framerate", str(a.fps), "-i", str(out / "fr/%05d.jpg"), "-i", str(out / "mix.wav"),
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-c:a", "aac", "-b:a", "160k",
         "-af", "loudnorm=I=-16:TP=-1.5", "-shortest", str(mp4)])
-    (out / "roteiro.txt").write_text("\n".join(s["text"] for s in script["sentences"]) + "\n")
+    (out / "script.txt").write_text("\n".join(s["text"] for s in script["sentences"]) + "\n")
     print("pronto:", mp4)
 
 main()
