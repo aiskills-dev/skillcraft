@@ -24,6 +24,7 @@ def main():
     page = page.replace("__TIM__", json.dumps(tim, ensure_ascii=False))
     page = page.replace("__FONTS__", (ROOT / "docs/assets/fonts").as_uri())
     page = page.replace("__CORE__", (ROOT / "skillcraft/core.js").as_uri()).replace("__POST__", (ROOT / "skillcraft/post.js").as_uri())
+    page = page.replace("__DUVIDA__", (ROOT / "skillcraft/duvida.js").as_uri())
     page = page.replace("__SCENES__", (proj / "scenes.js").as_uri())
     page = page.replace('get("theme")||"lime"', f'get("theme")||"{a.theme}"')
     for f in proj.iterdir():

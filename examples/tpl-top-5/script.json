@@ -1,0 +1,16 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Top cinco comandos do Git." },
+  { "scene": 0, "text": "Salva esse vídeo." },
+  { "scene": 1, "text": "Número cinco: git status. Mostra o que mudou." },
+  { "scene": 1, "text": "Número quatro: git add. Prepara o que vai entrar." },
+  { "scene": 1, "text": "Número três: git commit. Salva a foto do código." },
+  { "scene": 1, "text": "Número dois: git pull. Baixa o trabalho do time." },
+  { "scene": 1, "text": "Número um: git push. Envia tudo pro GitHub." },
+  { "scene": 2, "text": "Esses cinco resolvem o dia a dia." },
+  { "scene": 2, "text": "O resto, você consulta quando precisa." },
+  { "scene": 2, "text": "Segue pra mais." }
+ ]
+}

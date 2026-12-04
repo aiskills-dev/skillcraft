@@ -1,0 +1,14 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Seu primeiro commit em quatro passos." },
+  { "scene": 0, "text": "Bora pro teclado." },
+  { "scene": 1, "text": "Passo um: git init. Cria o repositório." },
+  { "scene": 2, "text": "Passo dois: git add. Escolhe os arquivos." },
+  { "scene": 3, "text": "Passo três: git commit. Salva a foto." },
+  { "scene": 4, "text": "Passo quatro: git push. Manda pro GitHub." },
+  { "scene": 5, "text": "Quatro comandos." },
+  { "scene": 5, "text": "Projeto no ar, com histórico desde o dia um." }
+ ]
+}

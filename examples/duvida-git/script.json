@@ -1,0 +1,19 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Git e GitHub são a mesma coisa?" },
+  { "scene": 0, "text": "Não! E confundir os dois é muito comum." },
+  { "scene": 1, "text": "Git é uma máquina do tempo no seu computador." },
+  { "scene": 1, "text": "Cada commit é uma foto do seu projeto." },
+  { "scene": 1, "text": "Dá pra voltar pra qualquer foto, até offline." },
+  { "scene": 1, "text": "Ele foi criado em 2005, pelo Linus Torvalds." },
+  { "scene": 2, "text": "GitHub é um site que guarda os seus commits." },
+  { "scene": 2, "text": "Com ele, várias pessoas trabalham no mesmo projeto." },
+  { "scene": 2, "text": "Você envia com push e baixa com pull." },
+  { "scene": 3, "text": "E o pull request é a revisão antes de juntar o código." },
+  { "scene": 3, "text": "Também tem issues e automações." },
+  { "scene": 4, "text": "Resumo: Git é a ferramenta. GitHub é a nuvem." },
+  { "scene": 4, "text": "Comenta aí: qual foi o seu primeiro commit?" }
+ ]
+}

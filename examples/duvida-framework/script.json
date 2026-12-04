@@ -1,0 +1,20 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Framework ou biblioteca: qual a diferença?" },
+  { "scene": 0, "text": "Confundir os dois é muito comum." },
+  { "scene": 1, "text": "Os dois são códigos prontos, escritos por outra pessoa." },
+  { "scene": 1, "text": "A diferença é quem manda no fluxo." },
+  { "scene": 2, "text": "Biblioteca é uma caixa de ferramentas." },
+  { "scene": 2, "text": "Você chama a função, ela trabalha e devolve o resultado." },
+  { "scene": 2, "text": "Tipo a Axios: você pede os dados, ela busca." },
+  { "scene": 3, "text": "Framework é a planta da casa." },
+  { "scene": 3, "text": "Ele define a estrutura e chama o seu código." },
+  { "scene": 3, "text": "Isso tem nome: inversão de controle." },
+  { "scene": 4, "text": "E o React? Nasceu como biblioteca de interface." },
+  { "scene": 4, "text": "Mas muita gente usa como se fosse framework." },
+  { "scene": 5, "text": "Resumo: biblioteca você chama. Framework chama você." },
+  { "scene": 5, "text": "Comenta aí: qual você usa mais?" }
+ ]
+}

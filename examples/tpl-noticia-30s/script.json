@@ -1,0 +1,14 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Notícia em trinta segundos." },
+  { "scene": 0, "text": "Python 3.14 chegou." },
+  { "scene": 1, "text": "Lançado em outubro de 2025." },
+  { "scene": 1, "text": "Destaque um: threads sem GIL, agora oficiais." },
+  { "scene": 1, "text": "Destaque dois: template strings, as t-strings." },
+  { "scene": 1, "text": "Destaque três: mensagens de erro mais claras." },
+  { "scene": 2, "text": "Fonte: python ponto org." },
+  { "scene": 2, "text": "Salva pra ler com calma." }
+ ]
+}
