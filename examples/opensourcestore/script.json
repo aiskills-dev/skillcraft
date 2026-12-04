@@ -1,0 +1,50 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Pra instalar um programa livre, você procura repositório por repositório?"
+  },
+  {
+   "scene": 1,
+   "text": "Esse é o Open Source Store."
+  },
+  {
+   "scene": 2,
+   "text": "Uma loja de apps open source, feita em cima dos releases do GitHub."
+  },
+  {
+   "scene": 3,
+   "text": "Passo um: busque. São 204 apps curados, ou qualquer repositório público."
+  },
+  {
+   "scene": 4,
+   "text": "Passo dois: ele escolhe o arquivo certo pro seu sistema: Windows, Linux ou macOS."
+  },
+  {
+   "scene": 5,
+   "text": "Passo três: baixa e confere o checksum SHA-256."
+  },
+  {
+   "scene": 6,
+   "text": "Passo quatro: instala e checa se tem versão nova."
+  },
+  {
+   "scene": 7,
+   "text": "Dá pra testar no navegador, sem instalar nada."
+  },
+  {
+   "scene": 8,
+   "text": "O app é feito em Rust com Tauri, sem Electron."
+  },
+  {
+   "scene": 9,
+   "text": "É grátis e MIT."
+  },
+  {
+   "scene": 10,
+   "text": "Procure open source store no GitHub do marlon-agents."
+  }
+ ]
+}
