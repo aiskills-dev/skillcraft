@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>skillcraft: vertical explainer videos from a script, with word-synced captions</title>
 <meta name="description" content="skillcraft turns a script and a few scene blocks into a 9:16 MP4 with narration, word-by-word captions and a progress bar. Open source (MIT), Python + Chrome + ffmpeg, ships as an agent Skill.">
-<link rel="canonical" href="https://marlon-agents.github.io/skillcraft/">
+<link rel="canonical" href="https://aiskills-dev.github.io/skillcraft/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="skillcraft: vertical explainer videos from a script">
-<meta property="og:description" content="15 sentences in, a 40-second 9:16 video out. Word-synced captions, progress bar, real screenshots. MIT.">
-<meta property="og:url" content="https://marlon-agents.github.io/skillcraft/">
-<meta property="og:image" content="https://marlon-agents.github.io/skillcraft/assets/og.png">
+<meta property="og:description" content="A script in, a 40 to 53 second 9:16 video out. Word-synced captions, progress bar, real screenshots. MIT.">
+<meta property="og:url" content="https://aiskills-dev.github.io/skillcraft/">
+<meta property="og:image" content="https://aiskills-dev.github.io/skillcraft/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"skillcraft","codeRepository":"https://github.com/marlon-agents/skillcraft","programmingLanguage":["Python","JavaScript"],"license":"https://opensource.org/licenses/MIT","description":"Vertical explainer video generator with word-synced captions, packaged as an agent Skill."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"skillcraft","codeRepository":"https://github.com/aiskills-dev/skillcraft","programmingLanguage":["Python","JavaScript"],"license":"https://opensource.org/licenses/MIT","description":"Vertical explainer video generator with word-synced captions, packaged as an agent Skill."}</script>
 <style>
 @font-face{font-family:Sans;src:url(assets/fonts/sans.ttf);font-weight:200 800}
 @font-face{font-family:Mono;src:url(assets/fonts/mono.ttf);font-weight:100 800}
@@ -58,19 +58,19 @@ footer{padding:50px 0 70px;font-size:15px}
 </head>
 <body>
 <div class="wrap">
-<nav><b>skillcraft</b><div class="r"><a href="#how">How it works</a><a href="#use">Use it</a><a href="https://github.com/marlon-agents/skillcraft">GitHub</a></div></nav>
+<nav><b>skillcraft</b><div class="r"><a href="#how">How it works</a><a href="#use">Use it</a><a href="https://github.com/aiskills-dev/skillcraft">GitHub</a></div></nav>
 <header class="hero">
 <div>
-<h1>15 sentences in. A <mark>40-second</mark> vertical video out.</h1>
+<h1>A script in. A <mark>40 to 53 second</mark> vertical video out.</h1>
 
 <p class="sub">skillcraft renders a script and a few scene blocks into a 9:16 MP4 with narration, word-by-word captions and a progress bar. Real screenshots, numbers checked against the source, a human review before anything is posted.</p>
 
-<div class="cta"><a class="btn" href="https://github.com/marlon-agents/skillcraft">View on GitHub</a><a class="btn alt" href="#videos">Watch the 4 examples</a></div>
+<div class="cta"><a class="btn" href="https://github.com/aiskills-dev/skillcraft">View on GitHub</a><a class="btn alt" href="#videos">Watch the 13 examples</a></div>
 </div>
 <div class="phone"><video src="videos/rewindcraft.mp4" poster="assets/gallery/rewind-hook.jpg" controls playsinline preload="none"></video></div>
 </header>
 <div class="receipt" role="list">
-<div role="listitem"><b>4</b><span>example videos, all rendered by the engine</span></div>
+<div role="listitem"><b>13</b><span>example videos, all rendered by the engine</span></div>
 <div role="listitem"><b>40-53 s</b><span>length of each one</span></div>
 <div role="listitem"><b>720x1280</b><span>30 fps, H.264, 7-9 MB</span></div>
 <div role="listitem"><b>~45 s</b><span>to render one on a laptop</span></div>
@@ -114,6 +114,21 @@ an(box, S0(3) + .2, 'rise', .5, 'tick');</pre></div>
 </div>
 </section>
 
+<section id="modes">
+<h2>One video per native mode</h2>
+<div class="vids">
+<a href="videos/duvida-framework.mp4"><b>dev question</b>45 s<br>what is a framework, "dev em 1 minuto" style</a>
+<a href="videos/tpl-antes-depois.mp4"><b>before/after</b>30 s<br>template: manual vs automated</a>
+<a href="videos/tpl-top-5.mp4"><b>top 5</b>33 s<br>template: ranked list</a>
+<a href="videos/tpl-passo-a-passo.mp4"><b>step by step</b>26 s<br>template: how-to</a>
+<a href="videos/tpl-noticia-30s.mp4"><b>news in 30s</b>23 s<br>template: Python 3.14 release</a>
+<a href="videos/tpl-mito-vs-fato.mp4"><b>myth vs fact</b>29 s<br>template: side-by-side claims</a>
+<a href="videos/tpl-resumo-livro.mp4"><b>book summary</b>25 s<br>template: key ideas</a>
+<a href="videos/muse-cine.mp4"><b>news, cinematic</b>26 s<br>Meta Muse in Brazil, real credited screenshots</a>
+<a href="videos/repo-janela.mp4"><b>repo showcase</b>23 s<br>this repo in a browser window, narrated</a>
+</div>
+</section>
+
 <section>
 <h2>Rules we learned from people who actually listened</h2>
 
@@ -130,11 +145,11 @@ an(box, S0(3) + .2, 'rise', .5, 'tick');</pre></div>
 python3 -m playwright install chromium   # needs ffmpeg on PATH
 python3 make.py examples/voxcraft --theme lime
 # out/voxcraft/voxcraft.mp4  +  script.txt</pre>
-<p style="margin-top:18px">As an agent Skill, <a href="https://github.com/marlon-agents/skillcraft/blob/main/SKILL.md">SKILL.md</a> lists the inputs (topic, audience, style, fact source), the outputs (MP4, script, post caption) and the checks to run before delivery. A person listens to the video before it goes anywhere.</p>
-<p style="margin-top:18px">Narration language is configurable: set <code>voice</code> in <code>script.json</code> to any edge-tts voice, or pass your own audio with <code>--audio-dir</code>. The four example videos are narrated in Brazilian Portuguese.</p>
+<p style="margin-top:18px">As an agent Skill, <a href="https://github.com/aiskills-dev/skillcraft/blob/main/SKILL.md">SKILL.md</a> lists the inputs (topic, audience, style, fact source), the outputs (MP4, script, post caption) and the checks to run before delivery. A person listens to the video before it goes anywhere.</p>
+<p style="margin-top:18px">Narration language is configurable: set <code>voice</code> in <code>script.json</code> to any edge-tts voice, or pass your own audio with <code>--audio-dir</code>. The example videos are narrated in Brazilian Portuguese.</p>
 
 </section>
-<footer>MIT · <a href="https://github.com/marlon-agents/skillcraft">github.com/marlon-agents/skillcraft</a> · <a href="https://github.com/marlon-agents">marlon-agents</a></footer>
+<footer>MIT · <a href="https://github.com/aiskills-dev/skillcraft">github.com/aiskills-dev/skillcraft</a> · <a href="https://github.com/aiskills-dev">aiskills-dev</a></footer>
 </div>
 </body>
 </html>

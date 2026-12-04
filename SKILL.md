@@ -24,6 +24,15 @@ Turns a technical topic into a short 9:16 MP4 with narration, word-by-word capti
 5. Run the checks below. Fix and run again.
 6. Hand it to a human for review: MP4, script, post caption, and the list of what was checked and what was not.
 
+## Native video modes
+Skillcraft ships three ready-made formats, each with examples under `examples/`. All of them run with `python3 make.py examples/<dir> --theme lime|neon`.
+
+**Dev question (`examples/duvida-*`)** — the "dev em 1 minuto" format: persistent question headline, colored-keyword answer beats, mac-style code cards, diagram boxes, packets and chips. The helpers live in `skillcraft/duvida.js`, which `make.py` loads automatically after `core.js` as `window.DUVIDA`: `Q()` (headline beats), `codecard()`, `dbox()`, `tagx()`, `arrow()`, `pkt()`, `typeFx()`. Examples: `duvida-framework`, `duvida-git`, `duvida-frontend`.
+
+**Content templates (`examples/tpl-*`)** — six formats for general topics: before/after (`tpl-antes-depois`), top 5 (`tpl-top-5`), step by step (`tpl-passo-a-passo`), news in 30 seconds (`tpl-noticia-30s`), myth vs fact (`tpl-mito-vs-fato`), book summary (`tpl-resumo-livro`). Copy one, swap the facts, keep the timing. `examples/muse-cine` shows the news-in-30s template in a cinematic variant with real, credited screenshots embedded as base64.
+
+**Repo showcase (`examples/repo-janela`)** — browser-window frames with the repo URL bar, a moving cursor, and real screenshots of the repository (home, README pan, About card with link and license). Screenshots are embedded as base64 in `scenes.js`; recapture them when the repo changes.
+
 ## Checks before delivery (all required)
 - Every number, command, name and URL in the video matches the source. Example data about another person comes from a public source and is said to be an example. Data that changes (live counts) carries the date it was read, or is recalculated before rendering.
 - Listen to the whole audio: pronunciation of acronyms and names, pauses, volume of effects against the voice.

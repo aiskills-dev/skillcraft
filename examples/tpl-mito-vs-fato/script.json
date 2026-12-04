@@ -1,0 +1,15 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Mito ou fato?" },
+  { "scene": 0, "text": "Java e JavaScript são a mesma coisa?" },
+  { "scene": 1, "text": "Mito. Elas não têm parentesco." },
+  { "scene": 2, "text": "Fato: são linguagens completamente diferentes." },
+  { "scene": 2, "text": "Java roda em servidor e Android." },
+  { "scene": 2, "text": "JavaScript nasceu no navegador." },
+  { "scene": 3, "text": "E o nome? Jogada de marketing de 1995." },
+  { "scene": 3, "text": "Java estava em alta, e a Netscape embarcou." },
+  { "scene": 4, "text": "Resumo: Java é Java. JavaScript é JavaScript." }
+ ]
+}

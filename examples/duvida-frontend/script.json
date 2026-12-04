@@ -1,0 +1,19 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Front-end, back-end ou full stack?" },
+  { "scene": 0, "text": "O que cada um faz?" },
+  { "scene": 1, "text": "Front-end é a parte que você vê e clica." },
+  { "scene": 1, "text": "Botões, cores e textos: tudo isso é front-end." },
+  { "scene": 1, "text": "Roda no navegador, com HTML, CSS e JavaScript." },
+  { "scene": 2, "text": "Back-end é o que acontece por trás." },
+  { "scene": 2, "text": "Servidor, regras de negócio e banco de dados." },
+  { "scene": 2, "text": "Usa linguagens como Python, Java e Node." },
+  { "scene": 3, "text": "O botão comprar é front-end." },
+  { "scene": 3, "text": "Cobrar o cartão e salvar o pedido é back-end." },
+  { "scene": 4, "text": "Full stack faz os dois lados." },
+  { "scene": 4, "text": "E conecta a interface ao servidor." },
+  { "scene": 5, "text": "Comenta aí: você é front, back ou full stack?" }
+ ]
+}

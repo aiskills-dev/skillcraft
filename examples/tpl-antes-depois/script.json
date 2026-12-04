@@ -1,0 +1,17 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Seu projeto antes e depois de aprender Git." },
+  { "scene": 0, "text": "Olha só a diferença." },
+  { "scene": 1, "text": "Antes do Git era assim." },
+  { "scene": 1, "text": "Pasta final. Final dois. Final de verdade." },
+  { "scene": 1, "text": "Um zip atrás do outro." },
+  { "scene": 2, "text": "Depois do Git, tudo muda." },
+  { "scene": 2, "text": "Um repositório. Cada mudança vira um commit." },
+  { "scene": 2, "text": "Com mensagem, data e autor." },
+  { "scene": 2, "text": "Voltou atrás? É um comando." },
+  { "scene": 3, "text": "Git não é luxo. É a memória do seu projeto." },
+  { "scene": 3, "text": "Começa hoje." }
+ ]
+}

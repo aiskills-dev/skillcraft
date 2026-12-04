@@ -1,4 +1,4 @@
-"""Renderiza quadros: page.render(t) no Chrome, 1 processo por faixa de quadros."""
+"""Renders frames: page.render(t) in Chrome, one process per range of frames."""
 import json, subprocess, sys
 from pathlib import Path
 

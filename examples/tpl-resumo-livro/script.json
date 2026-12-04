@@ -1,0 +1,14 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Resumo de livro em um minuto." },
+  { "scene": 0, "text": "Código Limpo, de Robert C. Martin." },
+  { "scene": 1, "text": "Ideia um: nomes que explicam sozinhos." },
+  { "scene": 1, "text": "Ideia dois: funções pequenas, uma tarefa só." },
+  { "scene": 1, "text": "Ideia três: código claro dispensa comentário." },
+  { "scene": 1, "text": "E a base de tudo: testes." },
+  { "scene": 2, "text": "É de 2008, e continua atual." },
+  { "scene": 2, "text": "Já leu? Comenta sua ideia favorita." }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  { "scene": 0, "text": "Notícia em trinta segundos." },
+  { "scene": 0, "text": "Muse, a IA da Meta, chegou ao Brasil." },
+  { "scene": 1, "text": "Ele não só responde. Ele faz por você." },
+  { "scene": 1, "text": "Manda e-mails, compara preços, compra ingressos." },
+  { "scene": 1, "text": "E acompanha seus pedidos." },
+  { "scene": 2, "text": "Funciona no WhatsApp e em app próprio." },
+  { "scene": 2, "text": "É grátis, com limite. Ações sensíveis precisam da sua aprovação." },
+  { "scene": 2, "text": "Já testou?" }
+ ]
+}
