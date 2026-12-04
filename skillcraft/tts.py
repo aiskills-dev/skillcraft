@@ -1,4 +1,4 @@
-"""Narração frase a frase com tempos de palavra (edge-tts). Gera tim.json + a/s{i}.mp3."""
+"""Sentence-by-sentence narration with word timings (edge-tts). Writes tim.json + a/s{i}.mp3."""
 import asyncio, json, subprocess, sys
 from pathlib import Path
 import edge_tts
@@ -31,12 +31,12 @@ def run(script, out):
 
 
 def from_audio(script, out, audio_dir):
-    """Usa arquivos de voz prontos (um por frase, ordem alfabética 01, 02...) e estima o tempo de cada palavra."""
+    """Uses ready-made voice files (one per sentence, alphabetical order 01, 02...) and estimates each word's timing."""
     import re
     out = Path(out); (out / "a").mkdir(parents=True, exist_ok=True)
     files = sorted(f for f in Path(audio_dir).iterdir() if f.suffix.lower() in (".wav", ".mp3", ".m4a", ".ogg", ".flac"))
     S = script["sentences"]
-    if len(files) != len(S): raise SystemExit(f"{len(files)} arquivos de voz para {len(S)} frases")
+    if len(files) != len(S): raise SystemExit(f"{len(files)} voice files for {len(S)} sentences")
     gap, sgap = script.get("gap", 0.14), script.get("scene_gap", 0.5)
     sent, t = [], 0.4
     for i, (s, f) in enumerate(zip(S, files)):
