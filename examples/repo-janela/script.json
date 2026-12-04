@@ -2,11 +2,10 @@
  "voice": "pt-BR-AntonioNeural",
  "rate": "+8%",
  "sentences": [
-  { "scene": 0, "text": "Esse repositório é ouro." },
-  { "scene": 0, "text": "Skillcraft: texto vira vídeo." },
-  { "scene": 1, "text": "Você escreve quinze frases." },
-  { "scene": 1, "text": "Ele entrega um vídeo de quarenta segundos, com narração e legenda." },
-  { "scene": 2, "text": "Open source, no meu GitHub." },
-  { "scene": 2, "text": "Link: marlon traço agents, barra skillcraft." }
+  { "scene": 0, "text": "Esse repositório transforma texto em vídeo sozinho." },
+  { "scene": 1, "text": "Você escreve quinze frases, e ele gera um vídeo de quarenta segundos, com legenda sincronizada palavra por palavra." },
+  { "scene": 2, "text": "Olha o resultado: esse clipe foi gerado pela própria skill, direto do roteiro." },
+  { "scene": 3, "text": "É open source, licença MIT, feito em Python." },
+  { "scene": 4, "text": "O nome é skillcraft. Link do repositório na bio." }
  ]
 }

@@ -15,6 +15,22 @@ Open source tool and agent Skill that turns a script and a few scene blocks into
 
 Landing page: https://marlon-agents.github.io/skillcraft/ (source in [docs/index.html](docs/index.html)).
 
+## Native modes, one video each
+
+The Skill also ships ready-made formats (see SKILL.md, "Native video modes"). One rendered example per mode, all in [docs/videos/](docs/videos/):
+
+| Mode | Video | Topic |
+| --- | --- | --- |
+| dev question | [duvida-framework](docs/videos/duvida-framework.mp4) | What is a framework, "dev em 1 minuto" style |
+| before/after | [tpl-antes-depois](docs/videos/tpl-antes-depois.mp4) | Manual vs automated work |
+| top 5 | [tpl-top-5](docs/videos/tpl-top-5.mp4) | Ranked list |
+| step by step | [tpl-passo-a-passo](docs/videos/tpl-passo-a-passo.mp4) | How-to |
+| news in 30s | [tpl-noticia-30s](docs/videos/tpl-noticia-30s.mp4) | Python 3.14 release |
+| myth vs fact | [tpl-mito-vs-fato](docs/videos/tpl-mito-vs-fato.mp4) | Side-by-side claims |
+| book summary | [tpl-resumo-livro](docs/videos/tpl-resumo-livro.mp4) | Key ideas |
+| news, cinematic | [muse-cine](docs/videos/muse-cine.mp4) | Meta Muse in Brazil, real credited screenshots |
+| repo showcase | [repo-janela](docs/videos/repo-janela.mp4) | This repo in a browser window, narrated |
+
 ## Scenes
 
 <p>
