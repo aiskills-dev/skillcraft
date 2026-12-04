@@ -13,7 +13,7 @@ Open source tool and agent Skill that turns a script and a few scene blocks into
 | [open source store](docs/videos/opensourcestore.mp4) | 45 s | 11 | 204 open source apps from GitHub Releases |
 | [receita](docs/videos/receita.mp4) | 49 s | 11 | Four repos around the Brazilian tax reform calculators |
 
-Landing page (local build in `docs/`): [docs/index.html](docs/index.html). Português no final.
+Landing page: https://marlon-agents.github.io/skillcraft/ (source in [docs/index.html](docs/index.html)).
 
 ## Scenes
 
@@ -33,14 +33,18 @@ Frames come straight from the example videos (see `docs/assets/gallery/`).
 pip install -r requirements.txt
 python3 -m playwright install chromium   # or pass --chrome /path/to/chrome; ffmpeg must be on PATH
 python3 make.py examples/voxcraft --theme lime
-# out/voxcraft/voxcraft.mp4 + roteiro.txt
+# out/voxcraft/voxcraft.mp4 + script.txt
 ```
 
 Bring your own voice with `--audio-dir folder/` (one file per sentence: 01, 02, ...). The engine trims silence and estimates word timings. Captions always show the correct spelling, even when the audio needs a phonetic one. Without `--audio-dir` it falls back to edge-tts.
 
+## Narration language
+
+The narration language is configurable. By default the engine uses the edge-tts voice `pt-BR-AntonioNeural`, so the four example videos are narrated in Brazilian Portuguese. Set `"voice"` in your `script.json` to any edge-tts voice (for example `en-US-AndrewNeural`) and write the sentences in that language, or bring your own audio with `--audio-dir`. Captions follow the text you write.
+
 ## As an agent Skill
 
-[SKILL.md](SKILL.md) defines the inputs (topic, audience, style, fact source), the outputs (MP4, narration script, post caption), the checks before delivery, and the rule that a human reviews the video before it is posted. The craft rules are in [docs/techniques.md](docs/techniques.md), including the audio pitfalls that real listeners reported ("han han", "pá pá pá", "uá uá uá").
+[SKILL.md](SKILL.md) defines the inputs (topic, audience, style, fact source), the outputs (MP4, narration script, post caption), the checks before delivery, and the rule that a human reviews the video before it is posted. The craft rules are in [docs/techniques.md](docs/techniques.md), including the audio pitfalls that real listeners reported (a "breathing" music pad, a percussive pulse, a falling-pitch pop repeated dozens of times).
 
 ## Repository layout
 
@@ -61,7 +65,3 @@ edge-tts sends the script text to Microsoft's voice service. Do not put secrets 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). License: MIT. Fonts: Plus Jakarta Sans and JetBrains Mono (OFL).
-
-## PT-BR
-
-Gerador de vídeo vertical de mini aula (9:16) com narração em português, legenda palavra a palavra e barra de progresso. Você escreve o roteiro (`script.json`) e as cenas (`scenes.js`); o motor renderiza no Chrome e gera o MP4. Quatro exemplos reais incluídos (rewindcraft, voxcraft, open source store, receita). Uso: `python3 make.py examples/voxcraft --theme lime`. O [SKILL.md](SKILL.md) tem entradas, saídas e checagens antes de entregar, com revisão humana antes de postar.
