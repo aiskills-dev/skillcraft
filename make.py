@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""skillcraft: roteiro + cenas -> MP4 vertical 9:16 com narração PT-BR, legendas palavra a palavra e SFX curtos (sem música).
+
+Uso: python3 make.py examples/rewindcraft [--theme lime|neon] [--out out]
+"""
+import argparse, json, shutil, subprocess, sys
+from pathlib import Path
+ROOT = Path(__file__).parent.resolve()
+sys.path.insert(0, str(ROOT / "skillcraft"))
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("project"); ap.add_argument("--theme", default="lime"); ap.add_argument("--out", default="out")
+    ap.add_argument("--workers", type=int, default=4); ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--audio-dir", default=None, help="pasta com a voz pronta, um arquivo por frase (01, 02, ...)")
+    ap.add_argument("--chrome", default="-", help="caminho do Chrome/Chromium (opcional)")
+    a = ap.parse_args()
+    proj = Path(a.project).resolve(); out = (Path(a.out) / proj.name).resolve(); out.mkdir(parents=True, exist_ok=True)
+    script = json.loads((proj / "script.json").read_text())
+    import tts
+    tim = tts.from_audio(script, out, a.audio_dir) if a.audio_dir else tts.run(script, out)
+    # monta a página
+    page = (ROOT / "skillcraft/page.html").read_text()
+    page = page.replace("__TIM__", json.dumps(tim, ensure_ascii=False))
+    page = page.replace("__FONTS__", (ROOT / "assets/fonts").as_uri())
+    page = page.replace("__CORE__", (ROOT / "skillcraft/core.js").as_uri()).replace("__POST__", (ROOT / "skillcraft/post.js").as_uri())
+    page = page.replace("__SCENES__", (proj / "scenes.js").as_uri())
+    page = page.replace('get("theme")||"lime"', f'get("theme")||"{a.theme}"')
+    for f in proj.iterdir():
+        if f.suffix in (".png", ".jpg", ".svg"): shutil.copy(f, out / f.name)
+    (out / "page_run.html").write_text(page)
+    n = int(tim["total"] * a.fps); shutil.rmtree(out / "fr", ignore_errors=True)
+    procs = [subprocess.Popen([sys.executable, str(ROOT / "skillcraft/frames.py"), (out / "page_run.html").as_uri(), str(out),
+             str(k), str(n), str(a.workers), str(a.fps), a.chrome, "1" if k == 0 else "0"]) for k in range(a.workers)]
+    if any(p.wait() for p in procs): sys.exit("falha ao renderizar quadros")
+    subprocess.check_call([sys.executable, str(ROOT / "skillcraft/audio.py"), str(out)])
+    mp4 = out / f"{proj.name}.mp4"
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-framerate", str(a.fps), "-i", str(out / "fr/%05d.jpg"), "-i", str(out / "mix.wav"),
+        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-c:a", "aac", "-b:a", "160k",
+        "-af", "loudnorm=I=-16:TP=-1.5", "-shortest", str(mp4)])
+    (out / "roteiro.txt").write_text("\n".join(s["text"] for s in script["sentences"]) + "\n")
+    print("pronto:", mp4)
+
+main()
