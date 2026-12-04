@@ -1,0 +1,62 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Você escreve histórias e quer ouvir cada personagem com uma voz?"
+  },
+  {
+   "scene": 1,
+   "text": "Esse é o voxcraft."
+  },
+  {
+   "scene": 2,
+   "text": "Um leitor de roteiros em voz alta, grátis e open source."
+  },
+  {
+   "scene": 3,
+   "text": "Passo um: cole o seu capítulo. Pode ser texto, arquivo ou link."
+  },
+  {
+   "scene": 4,
+   "text": "Passo dois: ele separa o narrador e os personagens."
+  },
+  {
+   "scene": 5,
+   "text": "E você corrige quem fala cada linha."
+  },
+  {
+   "scene": 6,
+   "text": "Passo três: cada personagem ganha uma voz diferente."
+  },
+  {
+   "scene": 7,
+   "text": "Dá pra ajustar o ritmo, o tom e a emoção de cada trecho."
+  },
+  {
+   "scene": 8,
+   "text": "Passo quatro: é só apertar ouvir. A palavra falada fica marcada na página."
+  },
+  {
+   "scene": 9,
+   "text": "Funciona no navegador, sem instalar nada."
+  },
+  {
+   "scene": 10,
+   "text": "Quer um MP3? Com o servidor local, ele gera com vozes neurais."
+  },
+  {
+   "scene": 11,
+   "text": "São dez idiomas, incluindo português do Brasil."
+  },
+  {
+   "scene": 12,
+   "text": "Sem conta, sem assinatura. É MIT."
+  },
+  {
+   "scene": 13,
+   "text": "Procure o voxcraft no GitHub do marlon-agents."
+  }
+ ]
+}
