@@ -1,0 +1,50 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+8%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "A reforma tributária chegou, e calcular CBS e IBS vai virar rotina."
+  },
+  {
+   "scene": 1,
+   "text": "São quatro projetos open source que usam as calculadoras abertas da Receita Federal."
+  },
+  {
+   "scene": 2,
+   "text": "Atenção: são projetos independentes, sem vínculo com a Receita."
+  },
+  {
+   "scene": 3,
+   "text": "Um: API e SDK, em Python e TypeScript."
+  },
+  {
+   "scene": 4,
+   "text": "Dois: um copiloto de IA, via MCP, que usa a calculadora em vez de chutar o imposto."
+  },
+  {
+   "scene": 5,
+   "text": "Três: um auditor que lê XML de nota fiscal em lote."
+  },
+  {
+   "scene": 6,
+   "text": "Quatro: um simulador web pra comparar os regimes."
+  },
+  {
+   "scene": 7,
+   "text": "Tudo baseado na LC 214 de 2025."
+  },
+  {
+   "scene": 8,
+   "text": "Não substitui contador nem consultoria tributária."
+  },
+  {
+   "scene": 9,
+   "text": "Tudo MIT."
+  },
+  {
+   "scene": 10,
+   "text": "Procure receita federal calculadora rtc no GitHub do marlon-agents."
+  }
+ ]
+}
