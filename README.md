@@ -4,7 +4,7 @@ Open source tool and agent Skill that turns a script and a few scene blocks into
 
 ![skillcraft demo: four example videos](docs/assets/demo.gif)
 
-**15 sentences in, a 40-second video out.** Four real examples are included, each with real screenshots of the project it explains and numbers checked against the source:
+**A script in, a 40 to 53 second video out.** Four real examples are included, each with real screenshots of the project it explains and numbers checked against the source:
 
 | Video | Length | Sentences | Topic |
 |---|---|---|---|
