@@ -1,0 +1,2 @@
+// anim-anime: skillcraft animation style 'anime' (see skillcraft/styles.js). Run: python3 make.py examples/anim-anime --style anime
+STY.standard({"kick": "estilo anime", "hook": [["Estilo", false], ["anime.", true]], "points": [["Linhas de velocidade", "raios girando atrás do personagem"], ["Contorno grosso", "traço preto e sombra rosa"], ["Quadros curtos", "12 quadros por segundo"]], "mid": [["Ação", false], ["em", false], ["destaque.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

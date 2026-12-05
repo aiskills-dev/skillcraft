@@ -1,0 +1,2 @@
+// anim-clay: skillcraft animation style 'clay' (see skillcraft/styles.js). Run: python3 make.py examples/anim-clay --style clay
+STY.standard({"kick": "massinha", "hook": [["Personagens", false], ["de massinha.", true]], "points": [["Formas macias", "luz e sombra dão volume"], ["Quadro a quadro", "movimento em 10 quadros por segundo"], ["Tremida leve", "cada quadro varia um pouco"]], "mid": [["Feito", false], ["de", false], ["massinha.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

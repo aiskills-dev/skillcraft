@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo isométrico."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: cada cubo tem três faces."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: os blocos caem um a um."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: o chão segue o mesmo ângulo."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

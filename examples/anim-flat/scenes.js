@@ -1,0 +1,2 @@
+// anim-flat: skillcraft animation style 'flat' (see skillcraft/styles.js). Run: python3 make.py examples/anim-flat --style flat
+STY.standard({"kick": "movimento plano", "hook": [["Formas", false], ["planas.", true]], "points": [["Cores chapadas", "sem degradê e sem textura"], ["Formas simples", "círculo, quadrado e triângulo"], ["Rotação e escala", "cada forma entra girando"]], "mid": [["Simples", false], ["e", false], ["limpo.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

@@ -1,0 +1,2 @@
+// anim-isometric: skillcraft animation style 'isometric' (see skillcraft/styles.js). Run: python3 make.py examples/anim-isometric --style isometric
+STY.standard({"kick": "isométrico", "hook": [["Blocos", false], ["isométricos.", true]], "points": [["Três faces", "cada cubo tem luz, meia sombra e sombra"], ["Pilha", "os blocos caem um a um"], ["Grade", "o chão segue o mesmo ângulo"]], "mid": [["Tudo", false], ["em", false], ["ângulo.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

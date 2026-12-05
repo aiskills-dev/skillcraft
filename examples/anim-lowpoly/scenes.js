@@ -1,0 +1,2 @@
+// anim-lowpoly: skillcraft animation style 'lowpoly' (see skillcraft/styles.js). Run: python3 make.py examples/anim-lowpoly --style lowpoly
+STY.standard({"kick": "low-poly", "hook": [["Mundo", false], ["de triângulos.", true]], "points": [["Malha", "o cenário é uma rede de triângulos"], ["Faces", "cada triângulo tem a sua cor"], ["Entrada", "as peças giram e encaixam"]], "mid": [["Poucos", false], ["triângulos.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo colagem."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: recortes, papel rasgado e fita."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: palavras em bilhetes inclinados."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: textura pontilhada por cima."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

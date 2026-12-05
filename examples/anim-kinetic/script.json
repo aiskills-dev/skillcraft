@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo tipografia cinética."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: palavras gigantes ocupam a tela."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: cada linha entra por um lado."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: contorno e preenchimento alternam."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}
