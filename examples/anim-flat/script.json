@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo movimento plano."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: cores chapadas, sem degradê."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: círculo, quadrado e triângulo."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: cada forma entra girando."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

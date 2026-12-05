@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo anime."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: linhas de velocidade girando."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: contorno grosso e sombra rosa."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: doze quadros por segundo."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

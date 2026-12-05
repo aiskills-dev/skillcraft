@@ -33,6 +33,8 @@ Skillcraft ships three ready-made formats, each with examples under `examples/`.
 
 **Repo showcase (`examples/repo-janela`)** — browser-window frames with the repo URL bar, a moving cursor, and real screenshots of the repository (home, README pan, About card with link and license). Screenshots are embedded as base64 in `scenes.js`; recapture them when the repo changes.
 
+**Animation styles (`examples/anim-*`)** — nine looks selected with `--style`: `papercut`, `chalkboard`, `clay`, `isometric`, `collage`, `lowpoly`, `anime`, `flat`, `kinetic`. Run `python3 make.py examples/anim-clay --style clay --theme neon`. The styles live in `skillcraft/styles.js` (CSS and SVG written for this repo, no third-party art or prompts). In a `scenes.js`, `STY.standard({...})` builds a hook scene, three point cards and an outro; `STY.HERO[style]` draws the hero art alone. Stop-motion looks (papercut, clay, anime, collage) render at 10 to 12 steps per second on purpose. `scripts/new_anim_example.py` regenerates the nine examples.
+
 ## Checks before delivery (all required)
 - Every number, command, name and URL in the video matches the source. Example data about another person comes from a public source and is said to be an example. Data that changes (live counts) carries the date it was read, or is recalculated before rendering.
 - Listen to the whole audio: pronunciation of acronyms and names, pauses, volume of effects against the voice.

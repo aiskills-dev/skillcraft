@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo recorte de papel."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: camadas, cada uma com a sua sombra."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: o movimento sai em passos curtos."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: a borda é irregular, como cortada à mão."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

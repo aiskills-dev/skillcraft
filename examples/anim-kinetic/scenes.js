@@ -1,0 +1,2 @@
+// anim-kinetic: skillcraft animation style 'kinetic' (see skillcraft/styles.js). Run: python3 make.py examples/anim-kinetic --style kinetic
+STY.standard({"kick": "tipografia cinética", "hook": [["O texto", false], ["é a cena.", true]], "points": [["Palavras gigantes", "ocupam a tela inteira"], ["Entrada lateral", "cada linha vem de um lado"], ["Contorno e preenchimento", "alterna a cada linha"]], "mid": [["Texto", false], ["em", false], ["movimento.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

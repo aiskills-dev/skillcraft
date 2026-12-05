@@ -1,0 +1,2 @@
+// anim-chalkboard: skillcraft animation style 'chalkboard' (see skillcraft/styles.js). Run: python3 make.py examples/anim-chalkboard --style chalkboard
+STY.standard({"kick": "lousa de giz", "hook": [["Aula", false], ["na lousa.", true]], "points": [["Traço de giz", "o desenho aparece sendo riscado"], ["Fundo verde", "com poeira e manchas leves"], ["Letra manual", "cada palavra com borda irregular"]], "mid": [["Giz", false], ["e", false], ["lousa.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

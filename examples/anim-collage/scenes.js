@@ -1,0 +1,2 @@
+// anim-collage: skillcraft animation style 'collage' (see skillcraft/styles.js). Run: python3 make.py examples/anim-collage --style collage
+STY.standard({"kick": "colagem", "hook": [["Colagem", false], ["de recortes.", true]], "points": [["Recortes", "retângulos, papel rasgado e fita"], ["Palavras soltas", "cada uma em um bilhete inclinado"], ["Pontilhado", "textura de impressão por cima"]], "mid": [["Cole", false], ["e", false], ["recorte.", true]], "outro1": [["Mesmo", false], ["motor.", true]], "outro2": [["Outro", false], ["visual.", true]]});

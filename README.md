@@ -31,6 +31,22 @@ The Skill also ships ready-made formats (see SKILL.md, "Native video modes"). On
 | news, cinematic | [muse-cine](docs/videos/muse-cine.mp4) | Meta Muse in Brazil, real credited screenshots |
 | repo showcase | [repo-janela](docs/videos/repo-janela.mp4) | This repo in a browser window, narrated |
 
+## Animation styles, one video each
+
+Nine visual styles selected with `--style` (see [SKILL.md](SKILL.md), "Animation styles"). One rendered example per style, all in [docs/videos/](docs/videos/) (720x1280, about 17 s, narration in Brazilian Portuguese). All nine are 2D CSS/SVG illustrations written for this repo; `clay`, `isometric` and `lowpoly` approximate 3D looks in 2D, and the stop-motion styles (`papercut`, `clay`, `anime`, `collage`) render at 10 to 12 steps per second on purpose.
+
+| Style | Video | Look |
+| --- | --- | --- |
+| papercut | [anim-papercut](docs/videos/anim-papercut.mp4) | Paper cutout layers with their own shadow |
+| chalkboard | [anim-chalkboard](docs/videos/anim-chalkboard.mp4) | Chalk strokes drawn line by line |
+| clay | [anim-clay](docs/videos/anim-clay.mp4) | Claymation: soft shapes, squash and wobble |
+| isometric | [anim-isometric](docs/videos/anim-isometric.mp4) | Isometric cubes dropping into a stack |
+| collage | [anim-collage](docs/videos/anim-collage.mp4) | Tilted magazine-style cutouts |
+| lowpoly | [anim-lowpoly](docs/videos/anim-lowpoly.mp4) | Triangle mesh snapping into place |
+| anime | [anim-anime](docs/videos/anim-anime.mp4) | Speed lines, thick outline, short frames |
+| flat | [anim-flat](docs/videos/anim-flat.mp4) | Flat shapes in motion |
+| kinetic | [anim-kinetic](docs/videos/anim-kinetic.mp4) | Kinetic type entering from the sides |
+
 ## Scenes
 
 <p>

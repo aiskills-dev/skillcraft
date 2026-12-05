@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo lousa de giz."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: o desenho aparece sendo riscado."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: fundo verde com poeira leve."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: a letra tem borda irregular."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

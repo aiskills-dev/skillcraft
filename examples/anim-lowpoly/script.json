@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo low-poly."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: o cenário é uma malha de triângulos."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: cada triângulo tem a sua cor."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: as peças giram e encaixam."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

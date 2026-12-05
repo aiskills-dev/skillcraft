@@ -1,0 +1,30 @@
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+4%",
+ "sentences": [
+  {
+   "scene": 0,
+   "text": "Estilo massinha."
+  },
+  {
+   "scene": 1,
+   "text": "Primeiro: formas macias, com luz e sombra."
+  },
+  {
+   "scene": 1,
+   "text": "Segundo: movimento quadro a quadro."
+  },
+  {
+   "scene": 1,
+   "text": "Terceiro: uma tremida leve a cada quadro."
+  },
+  {
+   "scene": 2,
+   "text": "Mesmo motor do skillcraft, outro visual."
+  },
+  {
+   "scene": 2,
+   "text": "Feito em código."
+  }
+ ]
+}

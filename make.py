@@ -13,6 +13,7 @@ def main():
     ap.add_argument("project"); ap.add_argument("--theme", default="lime"); ap.add_argument("--out", default="out")
     ap.add_argument("--workers", type=int, default=4); ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--audio-dir", default=None, help="folder with ready-made voice files, one per sentence (01, 02, ...)")
+    ap.add_argument("--style", default=None, help="animation style: papercut, chalkboard, clay, isometric, collage, lowpoly, anime, flat, kinetic")
     ap.add_argument("--chrome", default="-", help="path to Chrome/Chromium (optional)")
     a = ap.parse_args()
     proj = Path(a.project).resolve(); out = (Path(a.out) / proj.name).resolve(); out.mkdir(parents=True, exist_ok=True)
@@ -25,6 +26,8 @@ def main():
     page = page.replace("__FONTS__", (ROOT / "docs/assets/fonts").as_uri())
     page = page.replace("__CORE__", (ROOT / "skillcraft/core.js").as_uri()).replace("__POST__", (ROOT / "skillcraft/post.js").as_uri())
     page = page.replace("__DUVIDA__", (ROOT / "skillcraft/duvida.js").as_uri())
+    page = page.replace("__STYLES__", (ROOT / "skillcraft/styles.js").as_uri())
+    if a.style: page = page.replace("window.TIM=", f"window.STYLE_NAME='{a.style}';window.TIM=",1)
     page = page.replace("__SCENES__", (proj / "scenes.js").as_uri())
     page = page.replace('get("theme")||"lime"', f'get("theme")||"{a.theme}"')
     for f in proj.iterdir():
